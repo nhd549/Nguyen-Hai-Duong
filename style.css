@@ -41,7 +41,7 @@ h1 { font-size: 1.05rem; font-weight: 700; }
 .index a { display: flex; align-items: center; gap: 14px; padding: 8px 16px 8px 8px; border-radius: 999px; font-weight: 600; font-size: 1.05rem; line-height: 1.3; transition: background .2s, transform .2s; }
 .index i { flex: none; display: grid; place-items: center; width: 2.3em; height: 2.3em; border-radius: 50%; background: var(--ocean); color: var(--white); font-weight: 800; }
 .index a:nth-child(2) i { background: var(--coral); color: var(--ink); } .index a:nth-child(3) i { background: var(--sun); color: var(--ink); }
-.index a:nth-child(4) i { background: var(--ink); } .index a:nth-child(5) i { background: var(--mint); color: var(--ink); }
+.index a:nth-child(4) i { background: var(--ink); } .index a:nth-child(5) i { background: var(--white); color: var(--ink); } .index a:nth-child(6) i { background: var(--mint); color: var(--ink); }
 .index a:hover { background: var(--white); transform: translateX(6px); }
 
 /* ----- mảng màu nối bằng mép sóng ----- */
@@ -85,7 +85,17 @@ figcaption { margin-top: 12px; font-weight: 500; }
 .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 50px); }
 .pair figcaption { text-align: center; font-size: 1.12rem; font-weight: 600; }
 
-/* V. kết nối */
+/* V. thành tích: điểm tổng trong bong bóng lớn, bốn kỹ năng bên cạnh */
+.ielts { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr); gap: clamp(20px, 3.4vw, 70px); align-items: center; }
+.overall { width: min(100%, 25vw); aspect-ratio: 1; margin: 0 auto; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: var(--ocean); color: var(--white); font-weight: 600; font-size: clamp(1rem, 1.35vw, 1.5rem); }
+.overall b { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: clamp(5rem, 10vw, 12rem); line-height: 1; letter-spacing: -.04em; color: var(--sun); }
+.skills { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(12px, 1.6vw, 32px); }
+.skills li { text-align: center; font-weight: 700; font-size: 1.15rem; }
+.skills b { display: grid; place-items: center; width: 100%; max-width: 230px; aspect-ratio: 1; margin: 0 auto 12px; border-radius: 50%; background: var(--white); font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: clamp(2.4rem, 4vw, 4.8rem); line-height: 1; transition: transform .35s; }
+.skills li:hover b { transform: translateY(-10px); }
+.when { margin-top: clamp(24px, 2.6vw, 46px); text-align: center; font-weight: 600; font-size: 1.1rem; }
+
+/* VI. kết nối */
 .links { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(12px, 1.4vw, 28px); }
 .links a { min-width: 0; display: flex; align-items: center; gap: 14px; padding: 12px 18px 12px 12px; background: var(--white); border-radius: 999px; transition: transform .25s, background .25s; }
 .links a:hover { transform: translateY(-6px); background: var(--sun); }
@@ -106,7 +116,7 @@ footer { margin-top: clamp(44px, 5vw, 90px); text-align: center; font-size: .95r
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
-  .index a, .bubbles span, .unis li, .links a { transition: none; }
+  .index a, .bubbles span, .unis li, .skills b, .links a { transition: none; }
 }
 
 /* ----- màn hình vừa ----- */
@@ -123,6 +133,8 @@ footer { margin-top: clamp(44px, 5vw, 90px); text-align: center; font-size: .95r
   .side-by-side { grid-template-columns: minmax(0, 1fr); }
   .bubbles { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 30px; }
   .bubbles span { width: min(100%, 210px); }
+  .ielts { grid-template-columns: minmax(0, 1fr); }
+  .overall { width: 270px; }
 }
 /* ----- điện thoại ----- */
 @media (max-width: 600px) {
@@ -132,6 +144,8 @@ footer { margin-top: clamp(44px, 5vw, 90px); text-align: center; font-size: .95r
   .index { width: max-content; max-width: 100%; margin: 0 auto; }
   .lines div { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .unis strong { font-size: 1.25rem; }
+  .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .skills b { max-width: 130px; }
   .unis li, video { border-radius: 24px; }
 }
 @media (max-width: 480px) { .links { grid-template-columns: minmax(0, 1fr); } }
