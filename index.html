@@ -11,6 +11,31 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Bricolage+Grotesque:wght@700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=19">
+  <script>
+    /* Luôn hiện bản mới nhất: so ngày cập nhật trên máy chủ với bản đang xem, mới hơn thì tự tải lại */
+    (function () {
+      if (!window.fetch || !window.Promise || location.protocol === 'file:') return;
+      var page = location.pathname, busy = false;
+      function moi(url) { return fetch(url, { cache: 'reload' }).catch(function () {}); }
+      function banMoi() {
+        if (busy) return;
+        busy = true;
+        fetch(page, { method: 'HEAD', cache: 'no-store' }).then(function (r) {
+          var server = r.ok ? Date.parse(r.headers.get('Last-Modified')) : NaN;
+          if (!(server > Date.parse(document.lastModified) + 1000)) return;
+          /* mỗi bản mới chỉ tải lại một lần; không ngắt video đang phát */
+          if (sessionStorage.getItem('ban-moi') === String(server)) return;
+          if ([].some.call(document.querySelectorAll('video'), function (v) { return !v.paused; })) return;
+          sessionStorage.setItem('ban-moi', String(server));
+          var files = [].map.call(document.querySelectorAll('link[rel="stylesheet"], img'), function (e) { return e.href || e.src; })
+            .filter(function (u) { return u.indexOf(location.origin) === 0; });
+          return Promise.all([moi(location.href.split('#')[0])].concat(files.map(moi))).then(function () { location.reload(); });
+        }).catch(function () {}).then(function () { busy = false; });
+      }
+      window.addEventListener('load', banMoi);
+      document.addEventListener('visibilitychange', function () { if (!document.hidden) banMoi(); });
+    })();
+  </script>
 </head>
 <body>
 
