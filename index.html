@@ -147,13 +147,16 @@
       var side = document.querySelector('.side'), links = document.querySelectorAll('.index a');
       function fit() { side.style.setProperty('--top', Math.min(76, window.innerHeight - side.offsetHeight - 22) + 'px'); }
       fit(); window.addEventListener('resize', fit); window.addEventListener('load', fit);
-      if (!('IntersectionObserver' in window)) return;
-      var so = new IntersectionObserver(function (entries) {
-        entries.forEach(function (en) {
-          if (en.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id); });
-        });
-      }, { rootMargin: '-14% 0px -76% 0px' });
-      links.forEach(function (a) { so.observe(document.querySelector(a.getAttribute('href'))); });
+      // mục lục: sáng nút của mục đang xem, chạm đáy trang thì sáng nút cuối
+      var secs = [].map.call(links, function (a) { return document.querySelector(a.getAttribute('href')); });
+      function mark() {
+        var now = -1;
+        secs.forEach(function (s, k) { if (s.getBoundingClientRect().top < 160) now = k; });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) now = secs.length - 1;
+        links.forEach(function (a, k) { a.classList.toggle('on', k === now); });
+      }
+      window.addEventListener('scroll', mark, { passive: true });
+      mark();
     })();
   </script>
 </body>
