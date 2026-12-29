@@ -3,132 +3,105 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#12224a">
+  <meta name="theme-color" content="#bfeaff">
   <meta name="description" content="Trang giới thiệu bản thân của Nguyễn Hải Dương - học sinh lớp 12A4 Trường THPT Hòn Gai.">
   <title>Hai Duong 12A4</title>
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@700&family=Playfair+Display:ital,wght@0,800;1,800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=15">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Bricolage+Grotesque:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=16">
 </head>
 <body>
 
-  <header class="menubar">
-    <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+  <!-- Mặt nước: tên lớn, ảnh ở giữa, lời chào bên trái, mục lục bên phải -->
+  <header class="surface">
     <h1>Giới thiệu về bản thân</h1>
-    <span class="menubar__end" aria-hidden="true">~/hai_duong</span>
+    <p class="hello">Xin chào, mình là</p>
+    <p class="name"><span>Nguyễn Hải Dương</span></p>
+    <div class="trio">
+      <div class="bio">
+        <p><span>Trang web này chứa các thông tin thú vị về mình,</span> <span>hãy cùng nhau khám phá nhé!</span></p>
+        <div class="school"><svg class="fish f1" viewBox="0 0 120 70" aria-hidden="true"><path d="M84 35 116 12q-9 23 0 46Z" fill="#e8462f"/><path d="M50 13q10-14 26-10-2 9-6 14Z" fill="#e8462f"/><path d="M4 36C16 12 42 6 62 12c16 5 26 16 30 23-4 8-14 19-30 24C42 65 16 60 4 36Z" fill="#ff6b57"/><path d="M48 9q12 26 0 53 8 0 14-3 10-24 0-47-6-3-14-3Z" fill="#fff" opacity=".75"/><circle cx="25" cy="30" r="5.5" fill="#fff"/><circle cx="24" cy="30" r="3" fill="#0b1f4b"/></svg><svg class="fish f2" viewBox="0 0 120 70" aria-hidden="true"><path d="M84 35 116 12q-9 23 0 46Z" fill="#f09a00"/><path d="M50 13q10-14 26-10-2 9-6 14Z" fill="#f09a00"/><path d="M4 36C16 12 42 6 62 12c16 5 26 16 30 23-4 8-14 19-30 24C42 65 16 60 4 36Z" fill="#ffc62e"/><path d="M48 9q12 26 0 53 8 0 14-3 10-24 0-47-6-3-14-3Z" fill="#fff" opacity=".75"/><circle cx="25" cy="30" r="5.5" fill="#fff"/><circle cx="24" cy="30" r="3" fill="#0b1f4b"/></svg><svg class="fish f3" viewBox="0 0 120 70" aria-hidden="true"><path d="M84 35 116 12q-9 23 0 46Z" fill="#0b49b0"/><path d="M50 13q10-14 26-10-2 9-6 14Z" fill="#0b49b0"/><path d="M4 36C16 12 42 6 62 12c16 5 26 16 30 23-4 8-14 19-30 24C42 65 16 60 4 36Z" fill="#1668e8"/><path d="M48 9q12 26 0 53 8 0 14-3 10-24 0-47-6-3-14-3Z" fill="#fff" opacity=".75"/><circle cx="25" cy="30" r="5.5" fill="#fff"/><circle cx="24" cy="30" r="3" fill="#0b1f4b"/></svg></div>
+      </div>
+      <img class="photo" src="1792331599627_185752321725800101_7836860445754106356_f6fa9b6c1da4b5276648519bb517ff6f.jpg" alt="Ảnh Nguyễn Hải Dương đứng trước bể cá lớn">
+      <nav class="index" aria-label="Mục lục">
+        <a href="#thong-tin"><i>I</i>Thông tin cơ bản</a>
+        <a href="#so-thich"><i>II</i>Sở thích</a>
+        <a href="#dai-hoc"><i>III</i>Trường đại học mơ ước</a>
+        <a href="#khoanh-khac"><i>IV</i>Khoảnh khắc năm học cuối</a>
+        <a href="#ket-noi"><i>V</i>Kết nối với mình</a>
+      </nav>
+    </div>
   </header>
 
-  <div class="layout">
+  <main>
 
-    <!-- Cột trái: ảnh khung vòm + mục lục -->
-    <aside class="side">
-      <img class="arch" src="1792331599627_185752321725800101_7836860445754106356_f6fa9b6c1da4b5276648519bb517ff6f.jpg" alt="Ảnh Nguyễn Hải Dương đứng trước bể cá lớn">
-      <nav class="index" aria-label="Mục lục">
-        <a href="#thong-tin"><i>I</i><span>Thông tin cơ bản</span></a>
-        <a href="#so-thich"><i>II</i><span>Sở thích</span></a>
-        <a href="#dai-hoc"><i>III</i><span>Trường đại học mơ ước</span></a>
-        <a href="#khoanh-khac"><i>IV</i><span>Khoảnh khắc năm học cuối</span></a>
-        <a href="#ket-noi"><i>V</i><span>Kết nối với mình</span></a>
-      </nav>
-    </aside>
+    <section class="band sun" id="thong-tin">
+      <div class="side-by-side">
+        <h2><i>I</i>Một số thông tin cơ bản</h2>
+        <dl class="lines reveal">
+          <div><dt>Họ và tên</dt><dd>Nguyễn Hải Dương</dd></div>
+          <div><dt>Tuổi</dt><dd>17 tuổi</dd></div>
+          <div><dt>Đang học</dt><dd>Lớp 12A4 · Trường THPT Hòn Gai</dd></div>
+          <div><dt>Ngày sinh</dt><dd>05/04/2009 · Bạch Dương · Mệnh Hỏa</dd></div>
+          <div><dt>Quê quán &amp; nơi sống</dt><dd>Sinh tại Đông Anh, Hà Nội · chuyển về Hạ Long sống từ năm 1 tuổi</dd></div>
+        </dl>
+      </div>
+    </section>
 
-    <main class="main">
+    <section class="band foam" id="so-thich">
+      <h2 class="mid"><i>II</i>Sở thích</h2>
+      <ul class="bubbles reveal">
+        <li><span aria-hidden="true">🎮</span>Chơi điện tử cùng bạn bè khi rảnh</li>
+        <li><span aria-hidden="true">⚽</span>Chơi thể thao sau giờ học để cải thiện sức khỏe và giải trí</li>
+        <li><span aria-hidden="true">🤖</span>Tìm hiểu về công nghệ và trí tuệ nhân tạo</li>
+        <li><span aria-hidden="true">🎧</span>Nghe nhạc và xem phim cuối ngày</li>
+      </ul>
+    </section>
 
-      <section class="intro">
-        <div class="intro__text">
-          <p class="hello">Xin chào, mình là</p>
-          <p class="name"><span>Nguyễn Hải Dương</span></p>
-          <p class="bio"><span>Trang web này chứa các thông tin thú vị về mình,</span> <span>hãy cùng nhau khám phá nhé!</span></p>
-        </div>
-        <div class="bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-      </section>
+    <section class="band coral" id="dai-hoc">
+      <h2><i>III</i>Các trường đại học mơ ước</h2>
+      <div class="dream reveal">
+        <ol class="unis">
+          <li><b>1</b><img src="ftu.png" alt="Logo Trường Đại học Ngoại thương" loading="lazy" onerror="this.remove()"><strong>FTU</strong><span>Trường Đại học Ngoại thương</span></li>
+          <li><b>2</b><img src="hust.png" alt="Logo Trường Đại học Bách khoa Hà Nội" loading="lazy" onerror="this.remove()"><strong>HUST</strong><span>Trường Đại học Bách khoa Hà Nội</span></li>
+          <li><b>3</b><img src="neu.png" alt="Logo Trường Đại học Kinh tế Quốc dân" loading="lazy" onerror="this.remove()"><strong>NEU</strong><span>Trường Đại học Kinh tế Quốc dân</span></li>
+          <li><b>4</b><img src="hlu.png" alt="Logo Trường Đại học Luật Hà Nội" loading="lazy" onerror="this.remove()"><strong>HLU</strong><span>Trường Đại học Luật Hà Nội</span></li>
+        </ol>
+        <figure>
+          <video controls preload="metadata" src="ngoaithuong.mp4">Trình duyệt của bạn không hỗ trợ video.</video>
+          <figcaption>Video giới thiệu về FTU (kênh "Rainy" trên YouTube)</figcaption>
+        </figure>
+      </div>
+    </section>
 
-      <!-- I. Thông tin -->
-      <section class="win win--sun reveal" id="thong-tin">
-        <div class="bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="file">thong_tin.txt</span><b class="no">I</b></div>
-        <div class="body">
-          <h2>Một số thông tin cơ bản</h2>
-          <dl class="facts">
-            <div><dt>Họ và tên</dt><dd>Nguyễn Hải Dương</dd></div>
-            <div><dt>Tuổi</dt><dd>17 tuổi</dd></div>
-            <div><dt>Đang học</dt><dd>Lớp 12A4 · Trường THPT Hòn Gai</dd></div>
-            <div><dt>Ngày sinh</dt><dd>05/04/2009 · Bạch Dương · Mệnh Hỏa</dd></div>
-            <div class="wide"><dt>Quê quán &amp; nơi sống</dt><dd>Sinh tại Đông Anh, Hà Nội · chuyển về Hạ Long sống từ năm 1 tuổi</dd></div>
-          </dl>
-        </div>
-      </section>
+    <section class="band ocean" id="khoanh-khac">
+      <h2 class="mid"><i>IV</i>Khoảnh khắc thú vị trong năm học cuối</h2>
+      <div class="pair reveal">
+        <figure>
+          <video controls preload="metadata" src="part1.mp4">Trình duyệt không hỗ trợ video.</video>
+          <figcaption>Ngày 20/10 · Phần 1</figcaption>
+        </figure>
+        <figure>
+          <video controls preload="metadata" src="part2.mp4">Trình duyệt không hỗ trợ video.</video>
+          <figcaption>Ngày 20/10 · Phần 2</figcaption>
+        </figure>
+      </div>
+    </section>
 
-      <!-- II. Sở thích -->
-      <section class="win win--coral reveal" id="so-thich">
-        <div class="bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="file">so_thich/</span><b class="no">II</b></div>
-        <div class="body">
-          <h2>Sở thích</h2>
-          <ul class="hobbies">
-            <li><span class="ico" aria-hidden="true">🎮</span>Chơi điện tử cùng bạn bè khi rảnh</li>
-            <li><span class="ico" aria-hidden="true">⚽</span>Chơi thể thao sau giờ học để cải thiện sức khỏe và giải trí</li>
-            <li><span class="ico" aria-hidden="true">🤖</span>Tìm hiểu về công nghệ và trí tuệ nhân tạo</li>
-            <li><span class="ico" aria-hidden="true">🎧</span>Nghe nhạc và xem phim cuối ngày</li>
-          </ul>
-        </div>
-      </section>
-
-      <!-- III. Đại học -->
-      <section class="win win--sea reveal" id="dai-hoc">
-        <div class="bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="file">dai_hoc/</span><b class="no">III</b></div>
-        <div class="body">
-          <h2>Các trường đại học mơ ước</h2>
-          <div class="duo">
-            <ol class="unis">
-              <li><b class="rank">1</b><img src="ftu.png" alt="Logo Trường Đại học Ngoại thương" loading="lazy" onerror="this.remove()"><div><span class="code">FTU</span><span class="uname">Trường Đại học Ngoại thương</span></div></li>
-              <li><b class="rank">2</b><img src="hust.png" alt="Logo Trường Đại học Bách khoa Hà Nội" loading="lazy" onerror="this.remove()"><div><span class="code">HUST</span><span class="uname">Trường Đại học Bách khoa Hà Nội</span></div></li>
-              <li><b class="rank">3</b><img src="neu.png" alt="Logo Trường Đại học Kinh tế Quốc dân" loading="lazy" onerror="this.remove()"><div><span class="code">NEU</span><span class="uname">Trường Đại học Kinh tế Quốc dân</span></div></li>
-              <li><b class="rank">4</b><img src="hlu.png" alt="Logo Trường Đại học Luật Hà Nội" loading="lazy" onerror="this.remove()"><div><span class="code">HLU</span><span class="uname">Trường Đại học Luật Hà Nội</span></div></li>
-            </ol>
-            <figure class="clip">
-              <video controls preload="metadata" src="ngoaithuong.mp4">Trình duyệt của bạn không hỗ trợ video.</video>
-              <figcaption>Video giới thiệu về FTU (kênh "Rainy" trên YouTube)</figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <!-- IV. Khoảnh khắc -->
-      <section class="win win--sun reveal" id="khoanh-khac">
-        <div class="bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="file">khoanh_khac/</span><b class="no">IV</b></div>
-        <div class="body">
-          <h2>Khoảnh khắc thú vị trong năm học cuối</h2>
-          <div class="duo">
-            <figure class="clip">
-              <video controls preload="metadata" src="part1.mp4">Trình duyệt không hỗ trợ video.</video>
-              <figcaption>Ngày 20/10 · Phần 1</figcaption>
-            </figure>
-            <figure class="clip">
-              <video controls preload="metadata" src="part2.mp4">Trình duyệt không hỗ trợ video.</video>
-              <figcaption>Ngày 20/10 · Phần 2</figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <!-- V. Kết nối -->
-      <section class="win win--coral reveal" id="ket-noi">
-        <div class="bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="file">ket_noi/</span><b class="no">V</b></div>
-        <div class="body">
-          <h2>Kết nối với mình</h2>
-          <div class="links">
-            <a class="link" href="https://zalo.me/0389887144" target="_blank" rel="noopener"><img src="zalo.jpg" alt="Zalo"><span><b>Zalo</b><small>0389887144</small></span></a>
-            <a class="link" href="https://www.facebook.com/iamnotchest" target="_blank" rel="noopener"><img src="fb.png" alt="Facebook"><span><b>Facebook</b><small>iamnotchest</small></span></a>
-            <a class="link" href="https://www.instagram.com/nhd_549/" target="_blank" rel="noopener"><img src="ig.jpg" alt="Instagram"><span><b>Instagram</b><small>@nhd_549</small></span></a>
-            <a class="link" href="https://www.threads.com/@nhd_549" target="_blank" rel="noopener"><img src="thread.png" alt="Threads"><span><b>Threads</b><small>@nhd_549</small></span></a>
-          </div>
-        </div>
-      </section>
-
+    <section class="band mint" id="ket-noi">
+      <h2 class="mid"><i>V</i>Kết nối với mình</h2>
+      <div class="links reveal">
+        <a href="https://zalo.me/0389887144" target="_blank" rel="noopener"><img src="zalo.jpg" alt="Zalo"><span><b>Zalo</b><small>0389887144</small></span></a>
+        <a href="https://www.facebook.com/iamnotchest" target="_blank" rel="noopener"><img src="fb.png" alt="Facebook"><span><b>Facebook</b><small>iamnotchest</small></span></a>
+        <a href="https://www.instagram.com/nhd_549/" target="_blank" rel="noopener"><img src="ig.jpg" alt="Instagram"><span><b>Instagram</b><small>@nhd_549</small></span></a>
+        <a href="https://www.threads.com/@nhd_549" target="_blank" rel="noopener"><img src="thread.png" alt="Threads"><span><b>Threads</b><small>@nhd_549</small></span></a>
+      </div>
       <footer>© 2026 Nguyễn Hải Dương · Cảm ơn bạn đã ghé thăm!</footer>
-    </main>
-  </div>
+    </section>
+
+  </main>
 
   <script>
     (function () {
@@ -140,23 +113,6 @@
         });
       }, { threshold: 0.12 });
       els.forEach(function (e) { io.observe(e); });
-    })();
-
-    // Cột ảnh bám theo khi cuộn; màn hình thấp thì bám sao cho luôn thấy phần cuối cột
-    (function () {
-      var side = document.querySelector('.side'), links = document.querySelectorAll('.index a');
-      function fit() { side.style.setProperty('--top', Math.min(76, window.innerHeight - side.offsetHeight - 22) + 'px'); }
-      fit(); window.addEventListener('resize', fit); window.addEventListener('load', fit);
-      // mục lục: sáng nút của mục đang xem, chạm đáy trang thì sáng nút cuối
-      var secs = [].map.call(links, function (a) { return document.querySelector(a.getAttribute('href')); });
-      function mark() {
-        var now = -1;
-        secs.forEach(function (s, k) { if (s.getBoundingClientRect().top < 160) now = k; });
-        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) now = secs.length - 1;
-        links.forEach(function (a, k) { a.classList.toggle('on', k === now); });
-      }
-      window.addEventListener('scroll', mark, { passive: true });
-      mark();
     })();
   </script>
 </body>
